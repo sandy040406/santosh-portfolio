@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santosh A - AI/ML Engineer Portfolio</title>
+    <meta name="description" content="Santosh A - AI/ML Engineer and Problem Solver. Third-year B.Tech AI & Data Science student at Shiv Nadar University.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Menu -->
+    <nav class="nav-menu">
+        <button class="nav-toggle" onclick="toggleNav()">
+            <span class="nav-icon">☰</span>
+            <span class="nav-text">Menu</span>
+        </button>
+        <div class="nav-links" id="navLinks">
+            <a href="#home" class="nav-link" onclick="scrollToSection('home')">
+                <span>🏠</span> Home
+            </a>
+            <a href="#about" class="nav-link" onclick="scrollToSection('about')">
+                <span>👤</span> About
+            </a>
+            <a href="#skills" class="nav-link" onclick="scrollToSection('skills')">
+                <span>🛠️</span> Skills
+            </a>
+            <a href="#projects" class="nav-link" onclick="scrollToSection('projects')">
+                <span>🚀</span> Projects
+            </a>
+            <a href="#achievements" class="nav-link" onclick="scrollToSection('achievements')">
+                <span>🏆</span> Achievements
+            </a>
+            <a href="#education" class="nav-link" onclick="scrollToSection('education')">
+                <span>🎓</span> Education
+            </a>
+            <a href="#contact" class="nav-link" onclick="scrollToSection('contact')">
+                <span>📧</span> Contact
+            </a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="header" id="home">
+            <div class="profile-img">
+                <img id="profileImage" src="./profile.jpg" alt="Santosh A Profile Picture" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="profile-initials" style="display: none;">SA</div>
+            </div>
+            <h1>Santosh A</h1>
+            <p class="subtitle">AI/ML Engineer & Problem Solver</p>
+            <p class="description">Third-year B.Tech AI & Data Science | Shiv Nadar University</p>
+            <div class="contact-links">
+                <a href="mailto:santosha0404@gmail.com" class="contact-link">
+                    <span class="icon">📧</span> Email
+                </a>
+                <a href="tel:+919944382550" class="contact-link">
+                    <span class="icon">📱</span> +91 9944382550
+                </a>
+                <a href="https://linkedin.com/in/santosh-anand-135b39270" class="contact-link" target="_blank">
+                    <span class="icon">💼</span> LinkedIn
+                </a>
+                <a href="https://github.com/sandy040406" class="contact-link" target="_blank">
+                    <span class="icon">💻</span> GitHub
+                </a>
+            </div>
+        </header>
+
+        <section class="section" id="about">
+            <h2>🎯 About Me</h2>
+            <p class="about-text">
+                Passionate AI/ML engineer with a strong foundation in machine learning algorithms, computer vision, and natural language processing. I love building intelligent systems that solve real-world problems, with experience in developing end-to-end applications from concept to deployment.
+            </p>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number">8.54</span>
+                    <span class="stat-label">CGPA / 10</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">4</span>
+                    <span class="stat-label">Major Projects</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">2</span>
+                    <span class="stat-label">Hackathon Achievements</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <h2>🛠️ Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>AI/ML & Data Science</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">Deep Learning</span>
+                        <span class="skill-tag">Image & Video Processing</span>
+                        <span class="skill-tag">NLP</span>
+                        <span class="skill-tag">Data Visualization</span>
+                        <span class="skill-tag">Statistics</span>
+                        <span class="skill-tag">Probability</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Web Development</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Flask</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">Streamlit</span>
+                        
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Platforms</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Supabase</span>
+                        <span class="skill-tag">Google APIs</span>
+                        <span class="skill-tag">scikit-learn</span>
+                        <span class="skill-tag">Pandas</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <h2>🚀 Featured Projects</h2>
+            
+            
+
+            <div class="project-card">
+    <div class="project-header">
+        <div class="project-title">MovieBox – MERN Movie Watchlist</div>
+        <div class="project-subtitle">Full Stack + AI Movie Recommendation Platform</div>
+    </div>
+    <p class="project-description">
+        Built a full-stack movie discovery and watchlist platform with secure authentication and AI-powered recommendations.
+    </p>
+    
+    <div class="tech-stack">
+        <span class="tech-tag">MongoDB</span>
+        <span class="tech-tag">Express.js</span>
+        <span class="tech-tag">React.js</span>
+        <span class="tech-tag">Node.js</span>
+        <span class="tech-tag">Gemini API</span>
+        <span class="tech-tag">TMDB API</span>
+        <span class="tech-tag">JWT</span>
+    </div>
+
+    <div class="project-details" id="project4">
+        <div class="achievement">
+            <strong>🔐 Secure Auth</strong> - Implemented JWT-based authentication
+        </div>
+        <div class="achievement">
+            <strong>🤖 AI Recommendations</strong> - Personalized suggestions using Gemini API
+        </div>
+        <div class="project-info">
+            <p><strong>Functionality:</strong> Discover, search, and manage personal movie watchlists.</p>
+            <p><strong>Data Integration:</strong> Real-time movie data via TMDB API.</p>
+            <p><strong>Deployment:</strong> Vercel (frontend), Render (backend), MongoDB Atlas.</p>
+        </div>
+        <div class="project-links">
+                        <a href="https://github.com/sandy040406/mern-movie-watchlist-backend" class="project-link">🔗 GitHub Repository</a>
+                    </div>
+    </div>
+    <button class="expand-btn" onclick="toggleProject('project4', this)">View Details</button>
+</div>
+
+<div class="project-card">
+                <div class="project-header">
+                    <div class="project-title">INTELLiGRADE - Answer Evaluation System</div>
+                    <div class="project-subtitle">NLP-powered Automated Grading Platform</div>
+                </div>
+                <p class="project-description">Web application that automates descriptive answer evaluation using advanced NLP and transformer models.</p>
+                
+                <div class="tech-stack">
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">FastAPI</span>
+                    <span class="tech-tag">NLP</span>
+                    <span class="tech-tag">S-BERT</span>
+                    <span class="tech-tag">Supabase</span>
+                    <span class="tech-tag">Gemini API</span>
+                </div>
+
+                <div class="project-details" id="project2">
+                    <div class="achievement">
+                        <strong>🎯 85-90% Accuracy</strong> - Matches human evaluator consistency
+                    </div>
+                    <div class="achievement">
+                        <strong>⚡ 95% Time Reduction</strong> - From 2-3 minutes to under 10 seconds per answer
+                    </div>
+                    <div class="achievement">
+                        <strong>🏆 Top 20 among 500+ Teams</strong> - External EdTech Competition
+                    </div>
+                    <div class="project-info">
+                        <p><strong>Challenge:</strong> Manual grading is time-intensive, subjective, and inconsistent.</p>
+                        <p><strong>Innovation:</strong> Built semantic understanding system using transformer-based NLP.</p>
+                        <p><strong>Technical Achievement:</strong> Custom confidence scoring and semantic similarity analysis.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sandy040406/IntelliGrade-Backend" class="project-link">🔗 GitHub Repository</a>
+                    </div>
+                </div>
+                <button class="expand-btn" onclick="toggleProject('project2', this)">View Details</button>
+            </div>
+
+<div class="project-card">
+    <div class="project-header">
+        <div class="project-title">Portfolio Risk Analyzer</div>
+        <div class="project-subtitle">Hybrid Financial Analytics + LSTM Prediction System</div>
+    </div>
+    <p class="project-description">
+        Developed a hybrid system combining Node.js orchestration with Python-based LSTM models for financial risk prediction.
+    </p>
+    
+    <div class="tech-stack">
+        <span class="tech-tag">Node.js</span>
+        <span class="tech-tag">Python</span>
+        <span class="tech-tag">TensorFlow</span>
+        <span class="tech-tag">LSTM</span>
+        <span class="tech-tag">yFinance</span>
+    </div>
+
+    <div class="project-details" id="project5">
+        <div class="achievement">
+            <strong>📊 Financial Metrics</strong> - Computed volatility, Sharpe ratio, VaR
+        </div>
+        <div class="achievement">
+            <strong>⚡ Hybrid Architecture</strong> - Efficient Node ↔ Python communication
+        </div>
+        <div class="project-info">
+            <p><strong>Core Idea:</strong> Combine real-time data with deep learning-based forecasting.</p>
+            <p><strong>Technical Approach:</strong> LSTM for time-series prediction with live market data.</p>
+            <p><strong>System Design:</strong> Used child processes for seamless interprocess communication.</p>
+        </div>
+        <div class="project-links">
+                        <a href="https://github.com/sandy040406/portfolio_risk_analyser" class="project-link">🔗 GitHub Repository</a>
+                    </div>
+    </div>
+    <button class="expand-btn" onclick="toggleProject('project5', this)">View Details</button>
+</div>
+
+<div class="project-card">
+                <div class="project-header">
+                    <div class="project-title">CURiOSCOPE - AI Learning Assistant</div>
+                    <div class="project-subtitle">Real-time Object Detection + Educational AI</div>
+                </div>
+                <p class="project-description">An innovative learning platform that uses computer vision to detect objects and generate educational content in real-time using AI.</p>
+                
+                <div class="tech-stack">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">YOLOv8</span>
+                    <span class="tech-tag">Streamlit</span>
+                    <span class="tech-tag">Google Gemini API</span>
+                    <span class="tech-tag">Computer Vision</span>
+                </div>
+
+                <div class="project-details" id="project1">
+                    <div class="achievement">
+                        <strong>🏆 SNUC HACKS Finalist</strong> - EdTech Hackathon Champion
+                    </div>
+                    <div class="achievement">
+                        <strong>⚡ Real-time Processing</strong> - Instant object detection and content generation
+                    </div>
+                    <div class="project-info">
+                        <p><strong>Problem Solved:</strong> Traditional learning lacks interactivity and real-world connection.</p>
+                        <p><strong>My Solution:</strong> Transform any object into a learning opportunity using AI and computer vision.</p>
+                        <p><strong>Impact:</strong> Enables experiential learning with multimodal AI responses including quizzes and video recommendations.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sandy040406/Curioscope" class="project-link">🔗 GitHub Repository</a>
+                    </div>
+                </div>
+                <button class="expand-btn" onclick="toggleProject('project1', this)">View Details</button>
+            </div>
+
+            
+        </section>
+
+        <section class="section" id="achievements">
+            <h2>🏆 Achievements & Recognition</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">🥇</div>
+                    <div class="achievement-content">
+                        <h3>SNUC HACKS Champion</h3>
+                        <p>Won EdTech Hackathon with CURiOSCOPE project</p>
+                        <span class="achievement-date">June 2025</span>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">🏆</div>
+                    <div class="achievement-content">
+                        <h3>Secured Top 20 in VIT Hackathon 2025 </h3>
+                        <p>INTELLiGRADE automated grading system</p>
+                        <span class="achievement-date">May 2025</span>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">📚</div>
+                    <div class="achievement-content">
+                        <h3>Academic Excellence</h3>
+                        <p>8.54 CGPA</p>
+                        <span class="achievement-date">Current</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="education">
+            <h2>🎓 Education</h2>
+            <div class="education-card">
+                <div class="education-content">
+                    <h3>B.Tech in Artificial Intelligence & Data Science</h3>
+                    <p class="institution"><strong>Shiv Nadar University, Chennai</strong></p>
+                    <p class="duration">August 2023 - May 2027 (Expected)</p>
+                    <p class="coursework"><strong>Relevant Coursework:</strong> Machine Learning, Deep Learning, Computer Vision, Data Structures & Algorithms, Web Development, Statistics & Probability</p>
+                </div>
+                <div class="education-stats">
+                    <div class="stat-card">
+                        <span class="stat-number">8.54</span>
+                        <span class="stat-label">CGPA</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <footer class="footer" id="contact">
+            <p>&copy; 2025 Santosh A. Ready to contribute to innovative teams and grow as an AI/ML engineer.</p>
+            <div class="contact-links">
+                <a href="mailto:santosha0404@gmail.com">📧 santosha0404@gmail.com</a>
+                <a href="tel:+919944382550">📱 +91 9944382550</a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
